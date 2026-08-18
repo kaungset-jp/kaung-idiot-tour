@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Idiots Tour</title>
+    <meta name="description" content="ミャンマーの魅力を、あなたに">
+    <link rel="icon" href="images/logo.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!------------- Goole Fonts --------------->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Philosopher&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="cover cover-home">
+        <header class="page-header">
+            <h1 class="align-center logo-link">
+                <a href="index.html" class="logo-a"><img class="logo" src="images/logo.png" alt="idior tour">
+                <span class="logo-name">Idiot Tour</span></a>
+            </h1>
+            <nav class="navbar">
+                <input type="checkbox" id="check">
+                <label for="check" class="checkbtn">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </label>
+                <div class="main-nav font-english">
+                    <a href="index.html">HOME</a>
+                    <a href="service.html">SERVICE</a>
+                    <a href="shop.html">SHOP</a>
+                    <a href="package.html">PACKAGE</a>
+                    <a href="about.html">ABOUT</a>
+                    <a href="contact.html">CONTACT</a>
+                </div>
+            </nav>
+        </header>
+    </div>
+    <main class="contact-container">
+        <section>
+            <h1>お問い合わせ</h1>
+            <p>ツアーのご予約やご質問など、お気軽にお問い合わせください。</p>
+        </section>
+        <section class="contact-section">
+            <form action="" class="contact-form">
+                <div class="form-group">
+                    <label for="name">お名前</label>
+                    <input type="text" id="name" placeholder="お名前を入力してください！">
+                </div>
+                <div class="form-group">
+                    <label for="email">メールアドレス</label>
+                    <input type="text" id="email" placeholder="example@email.com">
+                </div>
+                <div class="form-group">
+                    <label for="phone">電話番号</label>
+                    <input type="tel" id="phone" placeholder="090-1234-5678">
+                </div>
+                <div class="form-group">
+                    <label for="subject">お問い合わせ件名</label>
+                    <select name="subject" id="subject">
+                        <option value="">選択してください</option>
+                        <option value="tour">ツアー予約について</option>
+                        <option value="custom">オーダーメイド旅行のご相談</option>
+                        <option value="shop">お土産・ merchandise について</option>
+                        <option value="other">その他のお問い合わせ</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">お問い合わせ内容</label>
+                    <textarea id="message" name="message" rows="5" placeholder="ご質問やご要望をご記入ください..." ></textarea>
+                </div>
+                <button type="submit" class="submit-btn">送信する</button>
+            </form>
+        </section>
+        <section class="map-section">
+            <h2>Access & Location</h2>
+            <p>No. 123, Main Road, Yangon, Myanmar</p>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1524.2863991309614!2d95.17370904791427!3d19.333027056333595!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30c7fa433484b7d7%3A0x4c404ff66924b5f3!2sKaung%20Set!5e0!3m2!1sja!2sjp!4v1786894653937!5m2!1sja!2sjp" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-container">
+            <!-- Column 1: Logo & Brief -->
+            <div class="footer-col">
+                <h3>Idiot Tour</h3>
+                <p>ミャンマーの魅力を体感する — 忘れられない旅の思い出をあなたに。</p>
+            </div>
+            <!-- Column 2: Quick Links -->
+            <div class="footer-col">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="package.html">Packages</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <!-- Column 3: Contact Info & SNS Links -->
+            <div class="footer-col contact-col">
+                <h3>Contact Us</h3>
+                <p class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i> No. 123, Main Road, Yangon, Myanmar
+                </p>
+                <p class="contact-item">
+                    <i class="fas fa-phone-alt"></i> +95 9 123 456 789
+                </p>
+                <p class="contact-item">
+                    <a href="mailto:info@idiottour.com"><i class="fas fa-envelope"></i> info@idiottour.com</a>
+                </p>
+            <!-- SNS Links input -->
+                <div class="footer-social">
+                    <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://line.me" target="_blank" aria-label="LINE"><i class="fab fa-line"></i></a>
+                    <a href="https://youtube.com" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Idiot Tour. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
